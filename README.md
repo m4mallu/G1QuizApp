@@ -18,7 +18,7 @@ A simple and straightforward Android quiz application designed to help users pre
 
 Click the button below to download the latest APK directly.
 
-<a href="https://github.com/m4mallu/G1QuizApp/raw/master/G1QuizApp.apk">
+<a href="https://github.com/m4mallu/G1QuizApp/blob/master/G1Quiz.apk">
   <img src="https://img.shields.io/badge/Download-APK-brightgreen.svg" alt="Download APK">
 </a>
 
