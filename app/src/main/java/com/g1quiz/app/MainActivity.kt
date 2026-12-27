@@ -19,7 +19,7 @@ class MainActivity : ModernUi() {
         val correct=prefs.getInt("correct",0)
         label(if(answered==0) "Ready to begin?" else "${correct*100/answered}% accuracy",26,true,ink,stats)
         label("${prefs.getInt("sessions",0)} sessions  •  $answered answered",14,false,muted,stats)
-        if(prefs.contains("session")) button("Continue unfinished quiz"){ launch(0,true) }
+        if(prefs.contains("session_v3")) button("Continue unfinished quiz"){ launch(0,true) }
         val practice=card()
         label("Practice quiz",23,true,ink,practice)
         label("Instant feedback. Learn at your own pace.",15,false,muted,practice)
@@ -41,6 +41,6 @@ class MainActivity : ModernUi() {
     }
     private fun launch(n:Int,resume:Boolean){
         val go={ startActivity(Intent(this,QuizActivity::class.java).putExtra("length",n).putExtra("resume",resume)); Unit }
-        if(!resume && prefs.contains("session")) androidx.appcompat.app.AlertDialog.Builder(this).setTitle("Start a new quiz?").setMessage("Your unfinished session will be replaced if questions are available.").setNegativeButton("Cancel",null).setPositiveButton("Start"){_,_->go()}.show() else go()
+        if(!resume && prefs.contains("session_v3")) androidx.appcompat.app.AlertDialog.Builder(this).setTitle("Start a new quiz?").setMessage("Your unfinished session will be replaced if questions are available.").setNegativeButton("Cancel",null).setPositiveButton("Start"){_,_->go()}.show() else go()
     }
 }

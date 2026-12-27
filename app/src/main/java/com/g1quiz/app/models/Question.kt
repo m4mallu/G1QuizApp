@@ -6,7 +6,8 @@ data class Question(
     val question: Any?,
     val image: String?,
     val options: List<String>,
-    val answer: String
+    val answer: String,
+    val needsReview: Boolean = false
 ) {
     // Helper property used in app: questionText and correctIndex computed at runtime
     val questionText: String?

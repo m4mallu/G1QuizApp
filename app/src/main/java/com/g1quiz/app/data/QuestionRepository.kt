@@ -9,6 +9,6 @@ object QuestionRepository {
         cached?.let{return it}
         val type=object:TypeToken<List<Question>>(){}.type
         val parsed:List<Question> = context.assets.open("questions.json").bufferedReader().use { Gson().fromJson(it,type) }
-        return parsed.filter { it.options.size>=2 && it.options.contains(it.answer) }.distinctBy { it.id }.also { cached=it }
+        return parsed.filter { !it.needsReview && it.options.size>=2 && it.options.contains(it.answer) && it.options.distinct().size==it.options.size }.distinctBy { it.id }.also { cached=it }
     }
 }

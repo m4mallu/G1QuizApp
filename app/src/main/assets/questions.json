@@ -38,21 +38,14 @@
   {
     "id": 4,
     "image": "question4",
-    "question": [
-      "What does this sign mean?",
-      "",
-      "1. Construction sign-slow down obey flagman‘s directions.",
-      "2. A construction sign replacing flagman on duty.",
-      "3. Regulatory sign-reduce speed.",
-      "4. This sign warns of highway work operations ahead."
-    ],
+    "question": "What does this sign mean?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Construction sign-slow down obey flagman‘s directions.",
+      "A construction sign replacing flagman on duty.",
+      "Regulatory sign-reduce speed.",
+      "This sign warns of highway work operations ahead."
     ],
-    "answer": "Ans 4"
+    "answer": "This sign warns of highway work operations ahead."
   },
   {
     "id": 5,
@@ -129,21 +122,14 @@
   {
     "id": 11,
     "image": "question11",
-    "question": [
-      "What does this sign mean?",
-      "",
-      "1. No entry into intersection",
-      "2. This sign means no stopping",
-      "3. Vehicles approaching from the angle shown must stop",
-      "4. Need to stop for stop signs in directions of arrows"
-    ],
+    "question": "What does this sign mean?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "No entry into intersection",
+      "This sign means no stopping",
+      "Vehicles approaching from the angle shown must stop",
+      "Need to stop for stop signs in directions of arrows"
     ],
-    "answer": "Ans 2"
+    "answer": "This sign means no stopping"
   },
   {
     "id": 12,
@@ -220,21 +206,14 @@
   {
     "id": 18,
     "image": "question18",
-    "question": [
-      "What does this sign mean?",
-      "",
-      "1. Lane usage sign meaning right turn only",
-      "2. Lane usage sign permitting all turns including left",
-      "3. No parking from arrows to corner",
-      "4. Advance warning danger"
-    ],
+    "question": "What does this sign mean?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Lane usage sign meaning right turn only",
+      "Lane usage sign permitting all turns including left",
+      "No parking from arrows to corner",
+      "Advance warning danger"
     ],
-    "answer": "Ans 1"
+    "answer": "Lane usage sign meaning right turn only"
   },
   {
     "id": 19,
@@ -371,21 +350,14 @@
   {
     "id": 30,
     "image": "question30",
-    "question": [
-      "What does this sign mean?",
-      "",
-      "1. You may exit if you remain in right hand lane.",
-      "2. End of highway, you must move into right hand lane.",
-      "3. You must not drive in right hand lane under any circumstances.",
-      "4. You must exit if you remain in right hand lane."
-    ],
+    "question": "What does this sign mean?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "You may exit if you remain in right hand lane.",
+      "End of highway, you must move into right hand lane.",
+      "You must not drive in right hand lane under any circumstances.",
+      "You must exit if you remain in right hand lane."
     ],
-    "answer": "Ans 4"
+    "answer": "You must exit if you remain in right hand lane."
   },
   {
     "id": 31,
@@ -426,78 +398,51 @@
   {
     "id": 34,
     "image": "question34",
-    "question": [
-      "What does this sign mean?",
-      "",
-      "1. Maximum speed of 50 kilometers (30 miles) per hour from this sign to next sign.",
-      "2. Speed limit for rural school zones.",
-      "3. End of 50 kilometers (30 miles) per hour zone.",
-      "4. Maximum speed of 50 kilometers (30 miles) per hour ahead."
-    ],
+    "question": "What does this sign mean?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Maximum speed of 50 kilometers (30 miles) per hour from this sign to next sign.",
+      "Speed limit for rural school zones.",
+      "End of 50 kilometers (30 miles) per hour zone.",
+      "Maximum speed of 50 kilometers (30 miles) per hour ahead."
     ],
-    "answer": "Ans 4"
+    "answer": "Maximum speed of 50 kilometers (30 miles) per hour ahead."
   },
   {
     "id": 35,
     "image": "question35",
-    "question": [
-      "When driving a motor vehicle on the highway at night you should use low beam headlight (dim lights) When:",
-      "",
-      "1. Meeting or following another vehicle?",
-      "2. Blinded by the headlights of an approaching vehicle?",
-      "3. Approaching an intersection?",
-      "4. Another driver dims his lights"
-    ],
+    "question": "When driving a motor vehicle on the highway at night you should use low beam headlight (dim lights) When:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Meeting or following another vehicle?",
+      "Blinded by the headlights of an approaching vehicle?",
+      "Approaching an intersection?",
+      "Another driver dims his lights"
     ],
-    "answer": "Ans 1"
+    "answer": "Meeting or following another vehicle?"
   },
   {
     "id": 36,
     "image": "question36",
-    "question": [
-      "Before leaving you car parked on a downgrade, you should:",
-      "",
-      "1. Turn your front wheel to the left and set your parking brake?",
-      "2. Set your parking brake only?",
-      "3. Leave your front wheels parallel to the curb?",
-      "4. Turn your front wheels to the right and set your parking brake"
-    ],
+    "question": "Before leaving you car parked on a downgrade, you should:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Turn your front wheel to the left and set your parking brake?",
+      "Set your parking brake only?",
+      "Leave your front wheels parallel to the curb?",
+      "Turn your front wheels to the right and set your parking brake"
     ],
-    "answer": "Ans 1"
+    "answer": "Turn your front wheel to the left and set your parking brake?",
+    "needsReview": true
   },
   {
     "id": 37,
     "image": "question36a",
-    "question": [
-      "If you have G1 or G2 Licence and you are driving under influence of alcohol?",
-      "",
-      "1. You will be called for an interview",
-      "2. Your Licence will be cancelled.",
-      "3. You will receive a warning letter.",
-      "4. Your Licence will be suspended for 30 days and you may be charged under criminal code."
-    ],
+    "question": "If you have G1 or G2 Licence and you are driving under influence of alcohol?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "You will be called for an interview",
+      "Your Licence will be cancelled.",
+      "You will receive a warning letter.",
+      "Your Licence will be suspended for 30 days and you may be charged under criminal code."
     ],
-    "answer": "Ans 4"
+    "answer": "Your Licence will be suspended for 30 days and you may be charged under criminal code."
   },
   {
     "id": 38,
@@ -526,21 +471,14 @@
   {
     "id": 40,
     "image": "question39",
-    "question": [
-      "When a 'School Bus' stops with red signals flashing the law requires drivers of other vehicles to:",
-      "",
-      "1. Reduce speed and pass with added care.",
-      "2. Does not matter provided you sound horn.",
-      "3. Wait for approaching vehicles to pass.",
-      "4. Stop until the bus proceeds or the signal lights are no longer operating."
-    ],
+    "question": "When a 'School Bus' stops with red signals flashing the law requires drivers of other vehicles to:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Reduce speed and pass with added care.",
+      "Does not matter provided you sound horn.",
+      "Wait for approaching vehicles to pass.",
+      "Stop until the bus proceeds or the signal lights are no longer operating."
     ],
-    "answer": "Ans 4"
+    "answer": "Stop until the bus proceeds or the signal lights are no longer operating."
   },
   {
     "id": 41,
@@ -593,78 +531,51 @@
   {
     "id": 45,
     "image": "question44",
-    "question": [
-      "When approaching an intersection where a stop sign faces you, what does the law require you to do?",
-      "",
-      "1. Stop and then proceed.",
-      "2. Stop and proceed when it is safe to do so.",
-      "3. Slow down and proceed when it is safe to do so.",
-      "4. Yield right of way if necessary to vehicles approaching from the left or right."
-    ],
+    "question": "When approaching an intersection where a stop sign faces you, what does the law require you to do?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Stop and then proceed.",
+      "Stop and proceed when it is safe to do so.",
+      "Slow down and proceed when it is safe to do so.",
+      "Yield right of way if necessary to vehicles approaching from the left or right."
     ],
-    "answer": "Ans 2"
+    "answer": "Stop and proceed when it is safe to do so."
   },
   {
     "id": 46,
     "image": "question45",
-    "question": [
-      "1. When you are approaching the spot designated for streetcar to take on or discharge passengers, what you suppose to do",
-      "",
-      "2. If you are not driving in on one way street, you could go pass from right side, By driving very carefully, at moderate speed and keeping in mind of pedestrians",
-      "3. Never pass that streetcar",
-      "4. I you are not driving in on oneway street you could pass from right side",
-      "5. Blow the horn and pass the street car"
-    ],
+    "question": "When you are approaching the spot designated for streetcar to take on or discharge passengers, what you suppose to do",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 3"
+      "If you are not driving in on one way street, you could go pass from right side, By driving very carefully, at moderate speed and keeping in mind of pedestrians",
+      "Never pass that streetcar",
+      "I you are not driving in on oneway street you could pass from right side",
+      "Blow the horn and pass the street car"
     ],
-    "answer": "Ans 1"
+    "answer": "If you are not driving in on one way street, you could go pass from right side, By driving very carefully, at moderate speed and keeping in mind of pedestrians",
+    "needsReview": true
   },
   {
     "id": 47,
     "image": "question46",
-    "question": [
-      "If you waiting in intersection to make left hand turn Lights turns red, What you should do?",
-      "",
-      "1. You should wait there because light is Red.",
-      "2. Back up your car.",
-      "3. Go straight but do not make a left turn.",
-      "4. Make the Left turn when it is safe to do."
-    ],
+    "question": "If you waiting in intersection to make left hand turn Lights turns red, What you should do?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "You should wait there because light is Red.",
+      "Back up your car.",
+      "Go straight but do not make a left turn.",
+      "Make the Left turn when it is safe to do."
     ],
-    "answer": "Ans 4"
+    "answer": "Make the Left turn when it is safe to do."
   },
   {
     "id": 48,
     "image": "question47",
-    "question": [
-      "Upon approaching an intersection marked with a 'yield' sign, you are required to:",
-      "",
-      "1. Keep same speed and look left and right.",
-      "2. Stop, and then enter the intersection quickly.",
-      "3. Stop, and then enter the intersection slowly.",
-      "4. Enter intersection only when way is clear."
-    ],
+    "question": "Upon approaching an intersection marked with a 'yield' sign, you are required to:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Keep same speed and look left and right.",
+      "Stop, and then enter the intersection quickly.",
+      "Stop, and then enter the intersection slowly.",
+      "Enter intersection only when way is clear."
     ],
-    "answer": "Ans 4"
+    "answer": "Enter intersection only when way is clear."
   },
   {
     "id": 49,
@@ -729,78 +640,50 @@
   {
     "id": 54,
     "image": "question53",
-    "question": [
-      "If you have G1 Licence, you could only drive on 400 series Highway or any road where speed is more 80 Km. Hr.",
-      "",
-      "1. You have a certified Driving instructor with you.",
-      "2. Driver with 4 years driving Licence.",
-      "3. When carefully you could enter highway.",
-      "4. When you get make experience"
-    ],
+    "question": "If you have G1 Licence, you could only drive on 400 series Highway or any road where speed is more 80 Km. Hr.",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "You have a certified Driving instructor with you.",
+      "Driver with 4 years driving Licence.",
+      "When carefully you could enter highway.",
+      "When you get make experience"
     ],
-    "answer": "Ans 1"
+    "answer": "You have a certified Driving instructor with you."
   },
   {
     "id": 55,
     "image": "question54",
-    "question": [
-      "Should your right wheels drop off the roadway, what is the best way to get back in the roadway?",
-      "1. Apply brakes to reduce speed.",
-      "2. Steer hard to the left.",
-      "3. Apply brakes and steer hard to the left.",
-      "4. Take foot off gas pedal; turn back when vehicle has slowed.",
-      ""
-    ],
+    "question": "Should your right wheels drop off the roadway, what is the best way to get back in the roadway?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Apply brakes to reduce speed.",
+      "Steer hard to the left.",
+      "Apply brakes and steer hard to the left.",
+      "Take foot off gas pedal; turn back when vehicle has slowed."
     ],
-    "answer": "Ans 4"
+    "answer": "Take foot off gas pedal; turn back when vehicle has slowed."
   },
   {
     "id": 56,
     "image": "question55",
-    "question": [
-      "When there is cyclist in your lane you should?",
-      "",
-      "1. Blow the horn & Pass.",
-      "2. Pass the cyclist in same lane.",
-      "3. Check in mirrors, signal, check the blindspot, if it is safe make the lane change & pass the cyclist.",
-      "4. Wait for the cyclist give the way then pass him."
-    ],
+    "question": "When there is cyclist in your lane you should?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Blow the horn & Pass.",
+      "Pass the cyclist in same lane.",
+      "Check in mirrors, signal, check the blindspot, if it is safe make the lane change & pass the cyclist.",
+      "Wait for the cyclist give the way then pass him."
     ],
-    "answer": "Ans 3"
+    "answer": "Check in mirrors, signal, check the blindspot, if it is safe make the lane change & pass the cyclist."
   },
   {
     "id": 57,
     "image": "question56",
-    "question": [
-      "To avoid the collision, you should?",
-      "",
-      "1. Always keep your headlights on.",
-      "2. Do not drive in busy traffic.",
-      "3. Keep more space in left, right, front and back of your vehicle and try to adjust you speed accordingly.",
-      "4. Don't drive in bad weather."
-    ],
+    "question": "To avoid the collision, you should?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Always keep your headlights on.",
+      "Do not drive in busy traffic.",
+      "Keep more space in left, right, front and back of your vehicle and try to adjust you speed accordingly.",
+      "Don't drive in bad weather."
     ],
-    "answer": "Ans 3"
+    "answer": "Keep more space in left, right, front and back of your vehicle and try to adjust you speed accordingly."
   },
   {
     "id": 58,
@@ -829,21 +712,14 @@
   {
     "id": 60,
     "image": "question59",
-    "question": [
-      "If you have G1 Licence most important thing is that you should",
-      "",
-      "1. Drive alone so that you won't get distracts.",
-      "2. You must have driver with you at least four year driving experience.",
-      "3. Hold the steering wheel with both hands.",
-      "4. Drive only day time."
-    ],
+    "question": "If you have G1 Licence most important thing is that you should",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Drive alone so that you won't get distracts.",
+      "You must have driver with you at least four year driving experience.",
+      "Hold the steering wheel with both hands.",
+      "Drive only day time."
     ],
-    "answer": "Ans 2"
+    "answer": "You must have driver with you at least four year driving experience."
   },
   {
     "id": 61,
@@ -884,40 +760,26 @@
   {
     "id": 64,
     "image": "question63",
-    "question": [
-      "To change licence from G1 to G2, what someone should do?",
-      "",
-      "1. Pass the written test, for G2.",
-      "2. Don't do any thing, after required time you will get G2 Licence by mail.",
-      "3. Complete defensive driving course.",
-      "4. After waiting the required time, pass the G1 Exist test."
-    ],
+    "question": "To change licence from G1 to G2, what someone should do?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Pass the written test, for G2.",
+      "Don't do any thing, after required time you will get G2 Licence by mail.",
+      "Complete defensive driving course.",
+      "After waiting the required time, pass the G1 Exist test."
     ],
-    "answer": "Ans 4"
+    "answer": "After waiting the required time, pass the G1 Exist test."
   },
   {
     "id": 65,
     "image": "question64",
-    "question": [
-      "When entering a freeway, you should signal, then:",
-      "",
-      "1. Stop on acceleration lane, wait for an opening, and then enter the freeway rapidly?",
-      "2. Slow down and then enter freeway at a sharp angle?",
-      "3. Drive slowly and be prepared to stop for freeway traffic?",
-      "4. Accelerate quickly to freeway speed and merge with freeway traffic?"
-    ],
+    "question": "When entering a freeway, you should signal, then:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Stop on acceleration lane, wait for an opening, and then enter the freeway rapidly?",
+      "Slow down and then enter freeway at a sharp angle?",
+      "Drive slowly and be prepared to stop for freeway traffic?",
+      "Accelerate quickly to freeway speed and merge with freeway traffic?"
     ],
-    "answer": "Ans 4"
+    "answer": "Accelerate quickly to freeway speed and merge with freeway traffic?"
   },
   {
     "id": 66,
@@ -934,40 +796,26 @@
   {
     "id": 67,
     "image": "question66",
-    "question": [
-      "If you have a G2 Licence you should",
-      "",
-      "1. Your blood alcohol concentration should be 0.0%, you can carry only as many a passengers, as many working seat belts.",
-      "2. You should not drive from midnight to 5 aim.",
-      "3. Not drive on 400 series highway.",
-      "4. Drive anywhere anytime you don't have any restrictions."
-    ],
+    "question": "If you have a G2 Licence you should",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Your blood alcohol concentration should be 0.0%, you can carry only as many a passengers, as many working seat belts.",
+      "You should not drive from midnight to 5 aim.",
+      "Not drive on 400 series highway.",
+      "Drive anywhere anytime you don't have any restrictions."
     ],
-    "answer": "Ans 1"
+    "answer": "Your blood alcohol concentration should be 0.0%, you can carry only as many a passengers, as many working seat belts."
   },
   {
     "id": 68,
     "image": "question67",
-    "question": [
-      "If there is motorcycle in you lane you should",
-      "",
-      "1. Check mirror & blindspot, give the signal, if safe then make the lane change.",
-      "2. Keep driving in same lane.",
-      "3. Keep behind the motorcyclist so that motorcyclist will know that you are there.",
-      "4. Blow the horn and ask the motorcycle to give away."
-    ],
+    "question": "If there is motorcycle in you lane you should",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Check mirror & blindspot, give the signal, if safe then make the lane change.",
+      "Keep driving in same lane.",
+      "Keep behind the motorcyclist so that motorcyclist will know that you are there.",
+      "Blow the horn and ask the motorcycle to give away."
     ],
-    "answer": "Ans 1"
+    "answer": "Check mirror & blindspot, give the signal, if safe then make the lane change."
   },
   {
     "id": 69,
@@ -984,21 +832,14 @@
   {
     "id": 70,
     "image": "question69",
-    "question": [
-      "If there is motorcycle on the road you should Extra careful because",
-      "",
-      "1. Motorcycles are very expensive.",
-      "2. Motorcycles is smaller in size that is why sometime it is hard to see and its is hard to estimate its speed.",
-      "3. Motorcycles is not any danger to the car.",
-      "4. It is motorcyclist responsibility to be more careful."
-    ],
+    "question": "If there is motorcycle on the road you should Extra careful because",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Motorcycles are very expensive.",
+      "Motorcycles is smaller in size that is why sometime it is hard to see and its is hard to estimate its speed.",
+      "Motorcycles is not any danger to the car.",
+      "It is motorcyclist responsibility to be more careful."
     ],
-    "answer": "Ans 2"
+    "answer": "Motorcycles is smaller in size that is why sometime it is hard to see and its is hard to estimate its speed."
   },
   {
     "id": 71,
@@ -1039,21 +880,14 @@
   {
     "id": 74,
     "image": "question73",
-    "question": [
-      "When lights are required, drivers are required to use low beam headlights:",
-      "",
-      "1. Within 1 km (0.6 mi) of the approach of another vehicle.",
-      "2. Within 150 m (500 ft) of the approach of another vehicle.",
-      "3. Within 300 m (100 ft) of the approach of another vehicle.",
-      "4. This is a safety practice, not a law"
-    ],
+    "question": "When lights are required, drivers are required to use low beam headlights:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Within 1 km (0.6 mi) of the approach of another vehicle.",
+      "Within 150 m (500 ft) of the approach of another vehicle.",
+      "Within 300 m (100 ft) of the approach of another vehicle.",
+      "This is a safety practice, not a law"
     ],
-    "answer": "Ans 2"
+    "answer": "Within 150 m (500 ft) of the approach of another vehicle."
   },
   {
     "id": 75,
@@ -1082,59 +916,38 @@
   {
     "id": 77,
     "image": "question76",
-    "question": [
-      "If you have G1 or G2 Licence, after how many demerit points your licence could be suspended",
-      "",
-      "1. 4 demerit points.",
-      "2. 6 demerit points.",
-      "3. 8 demerit points.",
-      "4. During first two year 9 or more demerit points"
-    ],
+    "question": "If you have G1 or G2 Licence, after how many demerit points your licence could be suspended",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "4 demerit points.",
+      "6 demerit points.",
+      "8 demerit points.",
+      "During first two year 9 or more demerit points"
     ],
-    "answer": "Ans 4"
+    "answer": "During first two year 9 or more demerit points"
   },
   {
     "id": 78,
     "image": "question77",
-    "question": [
-      "When the traffic signal-light facing you is red and you intend to go straight through the intersection, what must you do?",
-      "",
-      "1. Stop, give pedestrian the right-of-way, then proceeds with caution",
-      "2. Stop, proceed when the way is clear",
-      "3. Slow down; proceed when the way is clear",
-      "4. Stop; proceed only when the signal turns green and when the way is clear"
-    ],
+    "question": "When the traffic signal-light facing you is red and you intend to go straight through the intersection, what must you do?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Stop, give pedestrian the right-of-way, then proceeds with caution",
+      "Stop, proceed when the way is clear",
+      "Slow down; proceed when the way is clear",
+      "Stop; proceed only when the signal turns green and when the way is clear"
     ],
-    "answer": "Ans 4"
+    "answer": "Stop; proceed only when the signal turns green and when the way is clear"
   },
   {
     "id": 79,
     "image": "question78",
-    "question": [
-      "On a roadway where traffic is moving in both directions, in what position must you before making a left turn?",
-      "",
-      "1. Close to the right-hand side of the roadway.",
-      "2. Close to the left- hand side of the roadway.",
-      "3. Immediately to the right of the centre line of the roadway.",
-      "4. Does not matter provided you signal."
-    ],
+    "question": "On a roadway where traffic is moving in both directions, in what position must you before making a left turn?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Close to the right-hand side of the roadway.",
+      "Close to the left- hand side of the roadway.",
+      "Immediately to the right of the centre line of the roadway.",
+      "Does not matter provided you signal."
     ],
-    "answer": "Ans 3"
+    "answer": "Immediately to the right of the centre line of the roadway."
   },
   {
     "id": 80,
@@ -1151,21 +964,14 @@
   {
     "id": 81,
     "image": "question80",
-    "question": [
-      "When a streetcar is stopped to take on or discharge passengers, where there is no safety zone, what does the law require you to do before passing the streetcar?",
-      "",
-      "1. Stop behind the rear of the streetcar and then proceed",
-      "2. Sound horn and pass with caution",
-      "3. Pass on the left side when the way is clear",
-      "4. Stop 2m (6 ft) behind the rearmost door where passengers are getting on or off, and proceed only when it is safe to do so"
-    ],
+    "question": "When a streetcar is stopped to take on or discharge passengers, where there is no safety zone, what does the law require you to do before passing the streetcar?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Stop behind the rear of the streetcar and then proceed",
+      "Sound horn and pass with caution",
+      "Pass on the left side when the way is clear",
+      "Stop 2m (6 ft) behind the rearmost door where passengers are getting on or off, and proceed only when it is safe to do so"
     ],
-    "answer": "Ans 4"
+    "answer": "Stop 2m (6 ft) behind the rearmost door where passengers are getting on or off, and proceed only when it is safe to do so"
   },
   {
     "id": 82,
@@ -1194,40 +1000,26 @@
   {
     "id": 84,
     "image": "question83",
-    "question": [
-      "A flashing red signal light at an intersection means:",
-      "",
-      "1. Slow down and drive with increased caution.",
-      "2. Slow down and if necessary yield right-of-way to cars approaching from the left or right.",
-      "3. Signal light is out of order, proceed with caution.",
-      "4. Stop, Proceed only when it is safe to do so."
-    ],
+    "question": "A flashing red signal light at an intersection means:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Slow down and drive with increased caution.",
+      "Slow down and if necessary yield right-of-way to cars approaching from the left or right.",
+      "Signal light is out of order, proceed with caution.",
+      "Stop, Proceed only when it is safe to do so."
     ],
-    "answer": "Ans 4"
+    "answer": "Stop, Proceed only when it is safe to do so."
   },
   {
     "id": 85,
     "image": "question84",
-    "question": [
-      "When a right turn against a red signal light is permitted, what does the law require you to do before entering the intersection and making the turn?",
-      "",
-      "1. Slow down, proceed with caution",
-      "2. Stop, and then merge into traffic",
-      "3. Stop, signal makes the turn so as not to interfere with other traffic, including pedestrians",
-      "4. Slow down, signal and turn"
-    ],
+    "question": "When a right turn against a red signal light is permitted, what does the law require you to do before entering the intersection and making the turn?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Slow down, proceed with caution",
+      "Stop, and then merge into traffic",
+      "Stop, signal makes the turn so as not to interfere with other traffic, including pedestrians",
+      "Slow down, signal and turn"
     ],
-    "answer": "Ans 3"
+    "answer": "Stop, signal makes the turn so as not to interfere with other traffic, including pedestrians"
   },
   {
     "id": 86,
@@ -1244,21 +1036,14 @@
   {
     "id": 87,
     "image": "question86",
-    "question": [
-      "If you are involved in an accident in which someone is injured you must:",
-      "",
-      "1. Report the accident at once to the nearest provincial or municipal police office",
-      "2. Report the accident within 48 hours to the nearest provincial or municipal police office",
-      "3. Report the accident to you insurance company only",
-      "4. Report the accident to the Ministry of Transportation and Communications only"
-    ],
+    "question": "If you are involved in an accident in which someone is injured you must:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Report the accident at once to the nearest provincial or municipal police office",
+      "Report the accident within 48 hours to the nearest provincial or municipal police office",
+      "Report the accident to you insurance company only",
+      "Report the accident to the Ministry of Transportation and Communications only"
     ],
-    "answer": "Ans 1"
+    "answer": "Report the accident at once to the nearest provincial or municipal police office"
   },
   {
     "id": 88,
@@ -1275,21 +1060,14 @@
   {
     "id": 89,
     "image": "question88",
-    "question": [
-      "You can be charged with dangerous or careless driving if you?",
-      "",
-      "1. Make sudden lane change on the highway.",
-      "2. Forget put you signal.",
-      "3. Do not wear you seat belt.",
-      "4. Cause a collision while using cellular phone."
-    ],
+    "question": "You can be charged with dangerous or careless driving if you?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Make sudden lane change on the highway.",
+      "Forget put you signal.",
+      "Do not wear you seat belt.",
+      "Cause a collision while using cellular phone."
     ],
-    "answer": "Ans 4"
+    "answer": "Cause a collision while using cellular phone."
   },
   {
     "id": 90,
@@ -1306,21 +1084,14 @@
   {
     "id": 91,
     "image": "question90",
-    "question": [
-      "Never change lanes in traffic without:",
-      "",
-      "1. Blowing your horn and looking to the rear",
-      "2. Looking into the rear view mirror only",
-      "3. Giving proper signal and looking to make sure the move be made safely",
-      "4. Decreasing speed and giving correct signal"
-    ],
+    "question": "Never change lanes in traffic without:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Blowing your horn and looking to the rear",
+      "Looking into the rear view mirror only",
+      "Giving proper signal and looking to make sure the move be made safely",
+      "Decreasing speed and giving correct signal"
     ],
-    "answer": "Ans 3"
+    "answer": "Giving proper signal and looking to make sure the move be made safely"
   },
   {
     "id": 92,
@@ -1337,78 +1108,50 @@
   {
     "id": 93,
     "image": "question92",
-    "question": [
-      "When a car is stopped to allow a pedestrian to cross the street at a marked cross walk, you should:",
-      "",
-      "1. Pass the stopped car to the right.",
-      "2. Not pass any car stopped to allow a pedestrian to cross.",
-      "3. Sound horn for the driver of the stopped car to drive on.",
-      "4. Pass the stopped car on the left."
-    ],
+    "question": "When a car is stopped to allow a pedestrian to cross the street at a marked cross walk, you should:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Pass the stopped car to the right.",
+      "Not pass any car stopped to allow a pedestrian to cross.",
+      "Sound horn for the driver of the stopped car to drive on.",
+      "Pass the stopped car on the left."
     ],
-    "answer": "Ans 2"
+    "answer": "Not pass any car stopped to allow a pedestrian to cross."
   },
   {
     "id": 94,
     "image": "question93",
-    "question": [
-      "You are required to keep a safe distance behind the vehicle in front of you 50 kilometers (30 miles) an hour you should keep at least:",
-      "",
-      "1. Five car lengths behind the other vehicle.",
-      "2. One car length behind the other vehicle.",
-      "3. Three car length behind the other vehicle.",
-      "4. Seven car length behind the other vehicle"
-    ],
+    "question": "You are required to keep a safe distance behind the vehicle in front of you 50 kilometers (30 miles) an hour you should keep at least:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Five car lengths behind the other vehicle.",
+      "One car length behind the other vehicle.",
+      "Three car length behind the other vehicle.",
+      "Seven car length behind the other vehicle"
     ],
-    "answer": "Ans 3"
+    "answer": "Three car length behind the other vehicle."
   },
   {
     "id": 95,
     "image": "question94",
-    "question": [
-      "When approaching an intersection and you notice the roadway behind the intersection is blocked with traffic, you should:",
-      "",
-      "1. Keep as close as possible to the car ahead",
-      "2. Proceed slowly into the intersection until the traffic ahead moves on",
-      "3. Stop before entering the intersection and wait until traffic ahead moves on",
-      "4. Sound horn to warn cars ahead to move on"
-    ],
+    "question": "When approaching an intersection and you notice the roadway behind the intersection is blocked with traffic, you should:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Keep as close as possible to the car ahead",
+      "Proceed slowly into the intersection until the traffic ahead moves on",
+      "Stop before entering the intersection and wait until traffic ahead moves on",
+      "Sound horn to warn cars ahead to move on"
     ],
-    "answer": "Ans 3"
+    "answer": "Stop before entering the intersection and wait until traffic ahead moves on"
   },
   {
     "id": 96,
     "image": "question95",
-    "question": [
-      "When approaching railway crossing at which an electrical or mechanical signal device is warning of approach of a train you must:",
-      "",
-      "1. Stop not less than 1.5 m (15 ft) from the nearest rail.",
-      "2. Increase speed and cross tracks as quickly as possible.",
-      "3. Stop not less than 5 m (15 ft) from the nearest rail.",
-      "4. Slow down and proceed with caution."
-    ],
+    "question": "When approaching railway crossing at which an electrical or mechanical signal device is warning of approach of a train you must:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Stop not less than 1.5 m (15 ft) from the nearest rail.",
+      "Increase speed and cross tracks as quickly as possible.",
+      "Stop not less than 5 m (15 ft) from the nearest rail.",
+      "Slow down and proceed with caution."
     ],
-    "answer": "Ans 3"
+    "answer": "Stop not less than 5 m (15 ft) from the nearest rail."
   },
   {
     "id": 97,
@@ -1425,21 +1168,14 @@
   {
     "id": 98,
     "image": "question97",
-    "question": [
-      "When the driver of another vehicle is about to over take and pass your vehicle you must:",
-      "",
-      "1. Speed up so that passing is not necessary.",
-      "2. Signal to other drivers not to pass.",
-      "3. Move to the right and allow such vehicle to pass.",
-      "4. Move to the left to prevent passing."
-    ],
+    "question": "When the driver of another vehicle is about to over take and pass your vehicle you must:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Speed up so that passing is not necessary.",
+      "Signal to other drivers not to pass.",
+      "Move to the right and allow such vehicle to pass.",
+      "Move to the left to prevent passing."
     ],
-    "answer": "Ans 3"
+    "answer": "Move to the right and allow such vehicle to pass."
   },
   {
     "id": 99,
@@ -1480,59 +1216,38 @@
   {
     "id": 102,
     "image": "question101",
-    "question": [
-      "The best way to stop quickly on a wet or icy roadway is to:",
-      "",
-      "1. Pump the brake until you come to a stop.",
-      "2. Keep the foot off brake and let compression stop you.",
-      "3. Put brakes on hard and try to prevent vehicle from skidding.",
-      "4. Apply brakes the same way you always do."
-    ],
+    "question": "The best way to stop quickly on a wet or icy roadway is to:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Pump the brake until you come to a stop.",
+      "Keep the foot off brake and let compression stop you.",
+      "Put brakes on hard and try to prevent vehicle from skidding.",
+      "Apply brakes the same way you always do."
     ],
-    "answer": "Ans 1"
+    "answer": "Pump the brake until you come to a stop."
   },
   {
     "id": 103,
     "image": "question102",
-    "question": [
-      "Under which of the following conditions is it dangerous and unlawful to make ìUî turn?",
-      "",
-      "1. Upon a curve or on a hill where there is a clear view of less than 150 m (500 ft) in either direction.",
-      "2. On a railway crossing or within 30m (100ft) of a railway crossing.",
-      "3. Within 150 m (500 ft) of a bridge, viaduct or tunnel if driver's view is obstructed.",
-      "4. All of the above"
-    ],
+    "question": "Under which of the following conditions is it dangerous and unlawful to make ìUî turn?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Upon a curve or on a hill where there is a clear view of less than 150 m (500 ft) in either direction.",
+      "On a railway crossing or within 30m (100ft) of a railway crossing.",
+      "Within 150 m (500 ft) of a bridge, viaduct or tunnel if driver's view is obstructed.",
+      "All of the above"
     ],
-    "answer": "Ans 4"
+    "answer": "All of the above"
   },
   {
     "id": 104,
     "image": "question103",
-    "question": [
-      "Before moving your car from a parked position, you should:",
-      "",
-      "1. Signal and pull from curb.",
-      "2. Sound your horn and pull from curb slowly.",
-      "3. Check other traffic, signal and pull from curb quickly.",
-      "4. Check other traffic, signal and pull from curb when it is safe to do so."
-    ],
+    "question": "Before moving your car from a parked position, you should:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Signal and pull from curb.",
+      "Sound your horn and pull from curb slowly.",
+      "Check other traffic, signal and pull from curb quickly.",
+      "Check other traffic, signal and pull from curb when it is safe to do so."
     ],
-    "answer": "Ans 4"
+    "answer": "Check other traffic, signal and pull from curb when it is safe to do so."
   },
   {
     "id": 105,
@@ -1573,21 +1288,14 @@
   {
     "id": 108,
     "image": "question107",
-    "question": [
-      "When approaching a red traffic signal light and a police man motions you to go through, you must:",
-      "",
-      "1. Go through at once.",
-      "2. Call the policeman's attention to the red light.",
-      "3. Stop to make sure the policeman wants you to go through.",
-      "4. Wait for the light to turn green."
-    ],
+    "question": "When approaching a red traffic signal light and a police man motions you to go through, you must:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Go through at once.",
+      "Call the policeman's attention to the red light.",
+      "Stop to make sure the policeman wants you to go through.",
+      "Wait for the light to turn green."
     ],
-    "answer": "Ans 1"
+    "answer": "Go through at once."
   },
   {
     "id": 109,
@@ -1604,40 +1312,26 @@
   {
     "id": 110,
     "image": "question109",
-    "question": [
-      "In Ontario, when should you wear seat belt?",
-      "",
-      "1. Only for elderly people or children under sixteen years of age.",
-      "2. In between business hours only.",
-      "3. Always.",
-      "4. Never."
-    ],
+    "question": "In Ontario, when should you wear seat belt?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Only for elderly people or children under sixteen years of age.",
+      "In between business hours only.",
+      "Always.",
+      "Never."
     ],
-    "answer": "Ans 3"
+    "answer": "Always."
   },
   {
     "id": 111,
     "image": "question110",
-    "question": [
-      "When stopped by police at a roadside spot check and asked to provide a breath sample?",
-      "",
-      "1. You can refuse until a lawyer comes.",
-      "2. It is a criminal offence to refuse.",
-      "3. It is a traffic offence to refuse.",
-      "4. You can refuse if you've had nothing to drink."
-    ],
+    "question": "When stopped by police at a roadside spot check and asked to provide a breath sample?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "You can refuse until a lawyer comes.",
+      "It is a criminal offence to refuse.",
+      "It is a traffic offence to refuse.",
+      "You can refuse if you've had nothing to drink."
     ],
-    "answer": "Ans 2"
+    "answer": "It is a criminal offence to refuse."
   },
   {
     "id": 112,
@@ -1678,21 +1372,14 @@
   {
     "id": 115,
     "image": "question114",
-    "question": [
-      "At night when you meet another vehicle with blinding bright lights, the safest thing to do is?",
-      "",
-      "1. Open and shut your eyes rapidly.",
-      "2. Look at the headlights of the approaching vehicle.",
-      "3. Turn slightly to the right hand side.",
-      "4. Look slightly to the right hand side."
-    ],
+    "question": "At night when you meet another vehicle with blinding bright lights, the safest thing to do is?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Open and shut your eyes rapidly.",
+      "Look at the headlights of the approaching vehicle.",
+      "Turn slightly to the right hand side.",
+      "Look slightly to the right hand side."
     ],
-    "answer": "Ans 4"
+    "answer": "Look slightly to the right hand side."
   },
   {
     "id": 116,
@@ -1721,21 +1408,14 @@
   {
     "id": 118,
     "image": "question117",
-    "question": [
-      "Are cars drivers responsible for their passengers buckling up?",
-      "",
-      "1. Only if passengers are over sixteen years of age.",
-      "2. Only if passengers are from five years of age up to sixteen.",
-      "3. Only if passengers are in the front seat.",
-      "4. Only if passengers are over eighteen years of age,"
-    ],
+    "question": "Are cars drivers responsible for their passengers buckling up?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Only if passengers are over sixteen years of age.",
+      "Only if passengers are from five years of age up to sixteen.",
+      "Only if passengers are in the front seat.",
+      "Only if passengers are over eighteen years of age,"
     ],
-    "answer": "Ans 2"
+    "answer": "Only if passengers are from five years of age up to sixteen."
   },
   {
     "id": 119,
@@ -1752,173 +1432,110 @@
   {
     "id": 120,
     "image": "question119",
-    "question": [
-      "A flashing green light at an intersection where turns to the left and right are permitted, means:",
-      "",
-      "1. You may turn to the left if the way is clear.",
-      "2. You may turn to the right if the way is clear.",
-      "3. You may proceed straight through if the way is clear.",
-      "4. You may do any of the above."
-    ],
+    "question": "A flashing green light at an intersection where turns to the left and right are permitted, means:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "You may turn to the left if the way is clear.",
+      "You may turn to the right if the way is clear.",
+      "You may proceed straight through if the way is clear.",
+      "You may do any of the above."
     ],
-    "answer": "Ans 4"
+    "answer": "You may do any of the above."
   },
   {
     "id": 121,
     "image": "question120",
-    "question": [
-      "To what penalties is a driver liable who is convicted of driving while disqualified?",
-      "",
-      "1. A fine of $500 or imprisonment for six months or both.",
-      "2. Impoundment of the motor vehicle being operated for three months.",
-      "3. An additional 6 month period of suspension of driving privilege.",
-      "4. Any or all of the above."
-    ],
+    "question": "To what penalties is a driver liable who is convicted of driving while disqualified?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "A fine of $500 or imprisonment for six months or both.",
+      "Impoundment of the motor vehicle being operated for three months.",
+      "An additional 6 month period of suspension of driving privilege.",
+      "Any or all of the above."
     ],
-    "answer": "Ans 4"
+    "answer": "Any or all of the above."
   },
   {
     "id": 122,
     "image": "question121",
-    "question": [
-      "When it is safe to do so, passing other vehicles on the right sides:",
-      "",
-      "1. Is permitted on any street of highway.",
-      "2. Is permitted providing it is possible to do so by driving on the shoulder of the road.",
-      "3. Is not permitted under any circumstances.",
-      "4. Is not permitted when the street or highway has two or more lanes for traffic in the direction you are traveling."
-    ],
+    "question": "When it is safe to do so, passing other vehicles on the right sides:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Is permitted on any street of highway.",
+      "Is permitted providing it is possible to do so by driving on the shoulder of the road.",
+      "Is not permitted under any circumstances.",
+      "Is not permitted when the street or highway has two or more lanes for traffic in the direction you are traveling."
     ],
-    "answer": "Ans 4"
+    "answer": "Is not permitted when the street or highway has two or more lanes for traffic in the direction you are traveling."
   },
   {
     "id": 123,
     "image": "question122",
-    "question": [
-      "When a red signal light with a green arrow is shown at an intersection it means:",
-      "",
-      "1. Stop and wait for green light before making turn in the direction of the arrow.",
-      "2. Proceed with caution in the direction of the arrow yielding right-of-way to pedestrians and other traffic.",
-      "3. Stop and then proceed.",
-      "4. The green arrow is a signal for pedestrians only."
-    ],
+    "question": "When a red signal light with a green arrow is shown at an intersection it means:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Stop and wait for green light before making turn in the direction of the arrow.",
+      "Proceed with caution in the direction of the arrow yielding right-of-way to pedestrians and other traffic.",
+      "Stop and then proceed.",
+      "The green arrow is a signal for pedestrians only."
     ],
-    "answer": "Ans 2"
+    "answer": "Proceed with caution in the direction of the arrow yielding right-of-way to pedestrians and other traffic."
   },
   {
     "id": 124,
     "image": "question123",
-    "question": [
-      "When may a driver make a left turn on a red light?",
-      "",
-      "1. When the way is clear.",
-      "2. On any red light.",
-      "3. From a one way street into a one-way street when the way is clear and the vehicle has been brought to a full stop.",
-      "4. From a two way street into a two way street when the way is clear, and the vehicle has been brought to a full stop."
-    ],
+    "question": "When may a driver make a left turn on a red light?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "When the way is clear.",
+      "On any red light.",
+      "From a one way street into a one-way street when the way is clear and the vehicle has been brought to a full stop.",
+      "From a two way street into a two way street when the way is clear, and the vehicle has been brought to a full stop."
     ],
-    "answer": "Ans 3"
+    "answer": "From a one way street into a one-way street when the way is clear and the vehicle has been brought to a full stop."
   },
   {
     "id": 125,
     "image": "question124",
-    "question": [
-      "When a blowout occurs you should:",
-      "",
-      "1. Let up on the accelerator and concentrate on steering.",
-      "2. Accelerate and steer to the left.",
-      "3. Accelerate and steer to the right.",
-      "4. Let up on the accelerator and jam on the brakes."
-    ],
+    "question": "When a blowout occurs you should:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Let up on the accelerator and concentrate on steering.",
+      "Accelerate and steer to the left.",
+      "Accelerate and steer to the right.",
+      "Let up on the accelerator and jam on the brakes."
     ],
-    "answer": "Ans 1"
+    "answer": "Let up on the accelerator and concentrate on steering."
   },
   {
     "id": 126,
     "image": "question125",
-    "question": [
-      "In what lane of traffic should you drive when you intend to make a right-hand turn?",
-      "",
-      "1. Close to the left side of the roadway.",
-      "2. Close to the right-hand side of the roadway.",
-      "3. Close centre line of the roadway.",
-      "4. Does not matter provided you signal."
-    ],
+    "question": "In what lane of traffic should you drive when you intend to make a right-hand turn?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Close to the left side of the roadway.",
+      "Close to the right-hand side of the roadway.",
+      "Close centre line of the roadway.",
+      "Does not matter provided you signal."
     ],
-    "answer": "Ans 2"
+    "answer": "Close to the right-hand side of the roadway."
   },
   {
     "id": 127,
     "image": "question126",
-    "question": [
-      "Under which of the following conditions is the road likely to be most slippery?",
-      "",
-      "1. After it has rained for several hours.",
-      "2. For the first few minutes after it starts for rain or following a light drizzle.",
-      "3. When centre-line markings have just been painted.",
-      "4. When the highway is new and first used by the public."
-    ],
+    "question": "Under which of the following conditions is the road likely to be most slippery?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "After it has rained for several hours.",
+      "For the first few minutes after it starts for rain or following a light drizzle.",
+      "When centre-line markings have just been painted.",
+      "When the highway is new and first used by the public."
     ],
-    "answer": "Ans 2"
+    "answer": "For the first few minutes after it starts for rain or following a light drizzle."
   },
   {
     "id": 128,
     "image": "question127",
-    "question": [
-      "While driving around curve a good practice is to:",
-      "",
-      "1. Ride in the centre of the road.",
-      "2. Enter the curve at a steady speed and apply brakes if needed.",
-      "3. Slow down when entering curve only when pavement is slippery.",
-      "4. Enter curve slowly and increase speed as the driver gets the 'feel' of the curve."
-    ],
+    "question": "While driving around curve a good practice is to:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Ride in the centre of the road.",
+      "Enter the curve at a steady speed and apply brakes if needed.",
+      "Slow down when entering curve only when pavement is slippery.",
+      "Enter curve slowly and increase speed as the driver gets the 'feel' of the curve."
     ],
-    "answer": "Ans 4"
+    "answer": "Enter curve slowly and increase speed as the driver gets the 'feel' of the curve."
   },
   {
     "id": 129,
@@ -1935,21 +1552,14 @@
   {
     "id": 130,
     "image": "question129",
-    "question": [
-      "When does the law require lights on vehicles to be turned on?",
-      "",
-      "1. Between dust and dawn and at any other time you cannot see clearly for a distance of 150 meters (500 ft).",
-      "2. Between ½ hour before sunset to ½ hour after sunrise and at any other time you cannot see clearly for a distance of 150 meters (500 ft).",
-      "3. Between sunset and sunrise.",
-      "4. No specified time."
-    ],
+    "question": "When does the law require lights on vehicles to be turned on?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Between dust and dawn and at any other time you cannot see clearly for a distance of 150 meters (500 ft).",
+      "Between ½ hour before sunset to ½ hour after sunrise and at any other time you cannot see clearly for a distance of 150 meters (500 ft).",
+      "Between sunset and sunrise.",
+      "No specified time."
     ],
-    "answer": "Ans 2"
+    "answer": "Between ½ hour before sunset to ½ hour after sunrise and at any other time you cannot see clearly for a distance of 150 meters (500 ft)."
   },
   {
     "id": 131,
@@ -1966,39 +1576,25 @@
   {
     "id": 132,
     "image": "question131",
-    "question": [
-      "What must a driver do before entering a highway from a private road or driveway?",
-      "",
-      "1. Sound horn and proceed with caution.",
-      "2. Enter or cross the highway as quickly as possible.",
-      "3. Yield right-of-way to all vehicles approaching on the highway.",
-      "4. Give hand signal then take right-of-way."
-    ],
+    "question": "What must a driver do before entering a highway from a private road or driveway?",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "Sound horn and proceed with caution.",
+      "Enter or cross the highway as quickly as possible.",
+      "Yield right-of-way to all vehicles approaching on the highway.",
+      "Give hand signal then take right-of-way."
     ],
-    "answer": "Ans 3"
+    "answer": "Yield right-of-way to all vehicles approaching on the highway."
   },
   {
     "id": 133,
     "image": "question132",
-    "question": [
-      "It is more dangerous to drive at the maximum speed limit at night than during day time because:",
-      "",
-      "1. The roadways are more apt to be slippery at night.",
-      "2. You cannot see as far as ahead at night.",
-      "3. Your reaction time is slower at night.",
-      "4. Some drivers unlawfully drive with parking lights only."
-    ],
+    "question": "It is more dangerous to drive at the maximum speed limit at night than during day time because:",
     "options": [
-      "Ans 1",
-      "Ans 2",
-      "Ans 3",
-      "Ans 4"
+      "The roadways are more apt to be slippery at night.",
+      "You cannot see as far as ahead at night.",
+      "Your reaction time is slower at night.",
+      "Some drivers unlawfully drive with parking lights only."
     ],
-    "answer": "Ans 2"
+    "answer": "You cannot see as far as ahead at night."
   }
 ]

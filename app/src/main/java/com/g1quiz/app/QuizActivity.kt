@@ -18,6 +18,8 @@ class QuizActivity : ModernUi() {
     private var index=0
     private val answers=mutableMapOf<Int,String>()
     private var finished=false
+    private var pending:String?=null
+    private var seed=0L
     private var loaded=false
     override fun onCreate(savedInstanceState:Bundle?) {
         super.onCreate(savedInstanceState)
@@ -29,10 +31,12 @@ class QuizActivity : ModernUi() {
             runOnUiThread {
                 if(isFinishing || isDestroyed) return@runOnUiThread
                 result.fold(onSuccess={ all ->
-                    val restored=if(resume) prefs.getString("session",null) else null
+                    val restored=if(resume) prefs.getString("session_v3",null) else null
                     if(restored!=null) {
                         try {
                             val obj=JSONObject(restored); val ids=obj.getJSONArray("ids")
+                            seed=obj.optLong("seed",0L)
+                            pending=if(obj.isNull("pending")) null else obj.optString("pending")
                             val byId=all.associateBy{it.id}
                             questions=(0 until ids.length()).mapNotNull{byId[ids.getInt(it)]}
                             index=obj.getInt("index")
@@ -40,6 +44,7 @@ class QuizActivity : ModernUi() {
                             a.keys().forEach { key -> answers[key.toInt()]=a.getString(key) }
                         } catch(e:Exception){ questions=emptyList() }
                     } else {
+                        seed=kotlin.random.Random.nextLong()
                         val selected=when(length){
                             -1->all.filter{prefs.getStringSet("saved",emptySet())!!.contains(it.id.toString())}
                             -2->all.filter{prefs.getStringSet("mistakes",emptySet())!!.contains(it.id.toString())}
@@ -59,12 +64,12 @@ class QuizActivity : ModernUi() {
     }
     private fun persist(){
         if(!loaded || finished)return
-        val obj=JSONObject().put("ids",JSONArray(questions.map{it.id})).put("index",index)
+        val obj=JSONObject().put("ids",JSONArray(questions.map{it.id})).put("index",index).put("seed",seed).put("pending",pending ?: JSONObject.NULL)
         val a=JSONObject(); answers.forEach{(k,v)->a.put(k.toString(),v)}
-        obj.put("answers",a); prefs.edit().putString("session",obj.toString()).apply()
+        obj.put("answers",a); prefs.edit().putString("session_v3",obj.toString()).apply()
     }
     private fun render(){
-        screen()
+        screen(true)
         val q=questions[index]; val selected=answers[q.id]
         label("PRACTICE  •  ${index+1} / ${questions.size}",13,true,muted)
         val progress=ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal).apply{max=questions.size; progress=answers.size; progressTintList=ColorStateList.valueOf(blue)}
@@ -80,19 +85,31 @@ class QuizActivity : ModernUi() {
             }
         }
         label("CHOOSE YOUR ANSWER",12,true,muted)
-        q.options.forEachIndexed{i,option->
-            val b=button("${('A'+i)}.  $option",secondary=true){
-                if(!answers.containsKey(q.id)){answers[q.id]=option; persist(); render()}
+        val positional=Regex("""\b(above|below|all of these|any of these|both [a-d]\b|[a-d] and [a-d]\b)""",RegexOption.IGNORE_CASE)
+        val options=if(q.options.any{positional.containsMatchIn(it)}) q.options else q.options.shuffled(kotlin.random.Random(seed xor q.id.toLong()))
+        options.forEachIndexed { i, option ->
+            val confirmed=selected!=null
+            val active=if(confirmed) selected==option else pending==option
+            val correct=confirmed && option==q.answer
+            val incorrect=confirmed && active && !correct
+            val accent=when { correct->0xFF16784B.toInt(); incorrect->0xFFB92F3D.toInt(); active->if(dark) 0xFFADC9FF.toInt() else blue; else->muted }
+            val fill=when { correct->if(dark) 0xFF173D30.toInt() else 0xFFE1F4E9.toInt(); incorrect->if(dark) 0xFF522831.toInt() else 0xFFFCE5E5.toInt(); active->if(dark) 0xFF253B60.toInt() else 0xFFEAF0FF.toInt(); else->surface }
+            val card=com.google.android.material.card.MaterialCardView(this).apply {
+                radius=dp(16).toFloat(); cardElevation=0f; setCardBackgroundColor(fill)
+                strokeColor=accent; strokeWidth=dp(if(active || correct) 2 else 1)
+                isClickable=!confirmed; isFocusable=true; isCheckable=true; isChecked=active
+                minimumHeight=dp(64)
+                contentDescription="${('A'+i)}. $option" + when { correct->", correct answer"; incorrect->", incorrect answer"; active->", selected"; else->"" }
             }
-            b.gravity=android.view.Gravity.START or android.view.Gravity.CENTER_VERTICAL
-            if(selected!=null){
-                b.isClickable=false
-                if(option==q.answer || option==selected){
-                    b.backgroundTintList=ColorStateList.valueOf(if(option==q.answer) 0xFF16784B.toInt() else 0xFFB92F3D.toInt())
-                    b.setTextColor(Color.WHITE)
-                    b.text=(if(option==q.answer) "✓  " else "✗  ")+b.text
-                }
-            }
+            val row=android.widget.LinearLayout(this).apply { orientation=android.widget.LinearLayout.HORIZONTAL; gravity=android.view.Gravity.CENTER_VERTICAL; setPadding(dp(14),dp(12),dp(14),dp(12)); minimumHeight=dp(64) }
+            val letter=android.widget.TextView(this).apply { text="${('A'+i)}"; textSize=16f; setTextColor(accent); gravity=android.view.Gravity.CENTER; setTypeface(null,android.graphics.Typeface.BOLD) }
+            row.addView(letter,android.widget.LinearLayout.LayoutParams(dp(32),-2))
+            val answer=android.widget.TextView(this).apply { text=option; textSize=16f; setTextColor(ink); gravity=android.view.Gravity.START; setLineSpacing(dp(3).toFloat(),1f) }
+            row.addView(answer,android.widget.LinearLayout.LayoutParams(0,-2,1f).apply{marginStart=dp(8);marginEnd=dp(8)})
+            val indicator=android.widget.TextView(this).apply { text=when{correct->"✓";incorrect->"✗";active->"◉";else->"○"}; textSize=22f; setTextColor(accent); gravity=android.view.Gravity.CENTER }
+            row.addView(indicator,android.widget.LinearLayout.LayoutParams(dp(28),-2))
+            card.addView(row); add(card,gap=12)
+            if(!confirmed) card.setOnClickListener { pending=option; persist(); render() }
         }
         if(selected!=null) label(if(selected==q.answer) "Correct answer!" else "Incorrect. Review the highlighted answer.",16,true)
         val saved=prefs.getStringSet("saved",emptySet())!!.toMutableSet()
@@ -100,11 +117,13 @@ class QuizActivity : ModernUi() {
             if(!saved.add(q.id.toString()))saved.remove(q.id.toString())
             prefs.edit().putStringSet("saved",saved).apply(); render()
         }
-        val next=button(if(index==questions.lastIndex) "Finish quiz" else "Next question"){
-            if(index==questions.lastIndex) complete() else {index++;persist();render()}
+        val next=button(if(selected==null) "Check answer" else if(index==questions.lastIndex) "Finish quiz" else "Next question",footer){
+            if(selected==null){
+                pending?.let { answers[q.id]=it }; pending=null; persist(); render()
+            } else if(index==questions.lastIndex) complete() else { index++; pending=null; persist(); render() }
         }
-        next.isEnabled=selected!=null
-        if(index>0) button("Previous question",secondary=true){index--;persist();render()}
+        next.isEnabled=selected!=null || pending!=null
+        if(index>0) button("Previous question",secondary=true){index--;pending=null;persist();render()}
         button("Save & exit",secondary=true){finish()}
         button("End quiz",secondary=true){AlertDialog.Builder(this).setTitle("Finish this session?").setMessage("Unanswered questions will be counted separately.").setNegativeButton("Continue",null).setPositiveButton("Finish"){_,_->complete()}.show()}
     }
@@ -115,7 +134,7 @@ class QuizActivity : ModernUi() {
         val wrong=answers.size-correct
         val mistakes=prefs.getStringSet("mistakes",emptySet())!!.toMutableSet()
         questions.forEach{q-> answers[q.id]?.let{if(it==q.answer)mistakes.remove(q.id.toString())else mistakes.add(q.id.toString())}}
-        prefs.edit().remove("session").putStringSet("mistakes",mistakes).putInt("sessions",prefs.getInt("sessions",0)+1).putInt("answered",prefs.getInt("answered",0)+answers.size).putInt("correct",prefs.getInt("correct",0)+correct).apply()
+        prefs.edit().remove("session_v3").putStringSet("mistakes",mistakes).putInt("sessions",prefs.getInt("sessions",0)+1).putInt("answered",prefs.getInt("answered",0)+answers.size).putInt("correct",prefs.getInt("correct",0)+correct).apply()
         startActivity(Intent(this,ResultActivity::class.java).putExtra("score",correct).putExtra("total",questions.size).putExtra("wrong",wrong));finish()
     }
 }
