@@ -1,0 +1,35 @@
+package com.g1quiz.app
+import android.content.Context
+import android.content.res.ColorStateList
+import android.graphics.Color
+import android.graphics.Typeface
+import android.graphics.drawable.GradientDrawable
+import android.view.View
+import android.widget.*
+import androidx.appcompat.app.AppCompatActivity
+import com.google.android.material.button.MaterialButton
+open class ModernUi:AppCompatActivity(){
+ protected lateinit var body:LinearLayout
+ protected lateinit var footer:LinearLayout
+ protected lateinit var scroll:ScrollView
+ protected val prefs get()=getSharedPreferences("g1_v2",Context.MODE_PRIVATE)
+ protected val dark get()=resources.configuration.uiMode and 48 == 32
+ protected val ink get()=if(dark) 0xFFF0F4FF.toInt() else 0xFF17233B.toInt()
+ protected val muted get()=if(dark) 0xFFB9C6DF.toInt() else 0xFF53637D.toInt()
+ protected val surface get()=if(dark) 0xFF233149.toInt() else Color.WHITE
+ protected val blue=0xFF2457D6.toInt()
+ protected fun dp(n:Int)=(n*resources.displayMetrics.density+.5f).toInt()
+ protected fun screen(fixed:Boolean=false){
+  val bg=if(dark) 0xFF101827.toInt() else 0xFFF3F6FC.toInt()
+  val root=LinearLayout(this).apply{orientation=LinearLayout.VERTICAL;setBackgroundColor(bg)}
+  scroll=ScrollView(this).apply{isFillViewport=true}
+  body=LinearLayout(this).apply{orientation=LinearLayout.VERTICAL;setPadding(dp(20),dp(24),dp(20),dp(24))}
+  scroll.addView(body);root.addView(scroll,LinearLayout.LayoutParams(-1,0,1f))
+  footer=LinearLayout(this).apply{orientation=LinearLayout.VERTICAL;setPadding(dp(20),dp(4),dp(20),dp(12));setBackgroundColor(surface)}
+  if(fixed)root.addView(footer,LinearLayout.LayoutParams(-1,-2));setContentView(root)
+ }
+ protected fun add(v:View,parent:LinearLayout=body,gap:Int=10){parent.addView(v,LinearLayout.LayoutParams(-1,-2).apply{topMargin=dp(gap)})}
+ protected fun label(s:String,size:Int=16,bold:Boolean=false,color:Int=ink,parent:LinearLayout=body):TextView=TextView(this).apply{text=s;textSize=size.toFloat();setTextColor(color);if(bold)setTypeface(null,Typeface.BOLD);setLineSpacing(dp(3).toFloat(),1f);add(this,parent)}
+ protected fun card():LinearLayout=LinearLayout(this).apply{orientation=LinearLayout.VERTICAL;background=GradientDrawable().apply{setColor(surface);cornerRadius=dp(20).toFloat()};setPadding(dp(18),dp(12),dp(18),dp(18));add(this)}
+ protected fun button(s:String,parent:LinearLayout=body,secondary:Boolean=false,action:()->Unit):MaterialButton=MaterialButton(this).apply{text=s;isAllCaps=false;textSize=16f;minimumHeight=dp(56);cornerRadius=dp(16);backgroundTintList=ColorStateList.valueOf(if(secondary) surface else blue);setTextColor(if(secondary) ink else Color.WHITE);setOnClickListener{action()};add(this,parent)}
+}

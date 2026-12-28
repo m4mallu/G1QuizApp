@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="240dp" android:height="240dp" android:viewportWidth="256" android:viewportHeight="256">
+    <path android:fillColor="#A9D9F3" android:pathData="M8.000,24.000 L248.000,24.000 L248.000,232.000 L8.000,232.000 Z"/>
+    <path android:fillColor="#8A959E" android:pathData="M218.000,24.000 L230.000,24.000 L230.000,232.000 L218.000,232.000 Z"/>
+    <path android:fillColor="#7B8791" android:pathData="M104.000,30.000 L228.000,30.000 L228.000,37.000 L104.000,37.000 Z"/>
+    <path android:fillColor="#7B8791" android:pathData="M105.000,30.000 L112.000,30.000 L112.000,47.000 L105.000,47.000 Z"/>
+    <path android:fillColor="#161616" android:pathData="M59.000,44.000 L159.000,44.000 L159.000,218.000 L59.000,218.000 Z"/>
+    <path android:fillColor="#F2C52D" android:pathData="M64.000,49.000 L154.000,49.000 L154.000,213.000 L64.000,213.000 Z"/>
+    <path android:fillColor="#BD9225" android:pathData="M76.000,55.000 L142.000,55.000 L142.000,101.000 L76.000,101.000 Z"/>
+    <path android:fillColor="#161616" android:pathData="M87,78 A22,22 0 1 0 131,78 A22,22 0 1 0 87,78 Z"/>
+    <path android:fillColor="#783F44" android:pathData="M91,78 A18,18 0 1 0 127,78 A18,18 0 1 0 91,78 Z"/>
+    <path android:fillColor="#BD9225" android:pathData="M76.000,108.000 L142.000,108.000 L142.000,154.000 L76.000,154.000 Z"/>
+    <path android:fillColor="#161616" android:pathData="M87,131 A22,22 0 1 0 131,131 A22,22 0 1 0 87,131 Z"/>
+    <path android:fillColor="#8A7037" android:pathData="M91,131 A18,18 0 1 0 127,131 A18,18 0 1 0 91,131 Z"/>
+    <path android:fillColor="#BD9225" android:pathData="M76.000,161.000 L142.000,161.000 L142.000,207.000 L76.000,207.000 Z"/>
+    <path android:fillColor="#161616" android:pathData="M87,184 A22,22 0 1 0 131,184 A22,22 0 1 0 87,184 Z"/>
+    <path android:fillColor="#25BC65" android:pathData="M91,184 A18,18 0 1 0 127,184 A18,18 0 1 0 91,184 Z"/>
+    <path android:fillColor="#8EF4AE" android:pathData="M97,179 A7,7 0 1 0 111,179 A7,7 0 1 0 97,179 Z"/>
+</vector>

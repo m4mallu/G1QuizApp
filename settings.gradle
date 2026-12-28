@@ -1,2 +1,4 @@
-include ":app"
-rootProject.name = "G1QuizApp"
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
+rootProject.name = 'G1QuizApp-V2-Test'
+include ':app'

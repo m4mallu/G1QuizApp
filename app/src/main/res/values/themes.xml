@@ -1,15 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <style name="Theme.G1QuizApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/brand_blue</item>
-        <item name="colorPrimaryVariant">@color/brand_blue_dark</item>
-        <item name="colorOnPrimary">@color/white</item>
-        <item name="colorSecondary">#48A6A6</item>
-        <item name="colorSecondaryVariant">#287D7D</item>
-        <item name="colorOnSecondary">@color/white</item>
-        <item name="android:statusBarColor">@color/app_background</item>
-        <item name="android:windowLightStatusBar" tools:targetApi="l">true</item>
-        <item name="android:navigationBarColor">@color/app_background</item>
-        <item name="android:windowLightNavigationBar">true</item>
-    </style>
-</resources>
+<resources><style name="Theme.G1QuizApp" parent="Theme.Material3.DayNight.NoActionBar"><item name="colorPrimary">#2457D6</item><item name="colorOnPrimary">#FFFFFF</item></style></resources>
