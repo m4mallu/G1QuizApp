@@ -1,5 +1,5 @@
 <p align="center"><img src="icon.svg" width="128" alt="G1 Quiz icon"></p>
-<h1 align="center">G1 Quiz App</h1>
+<h1 align="center">Ontario G1 License Quiz App</h1>
 <p align="center"><b>Ontario G1 Driving Knowledge Test Practice</b><br>Learn • Practice • Improve</p>
 <p align="center">
 <img src="https://img.shields.io/badge/Version-2.0-blue" alt="Version 2.0">
