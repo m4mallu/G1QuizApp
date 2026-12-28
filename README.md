@@ -35,8 +35,6 @@ G1 Quiz App is an independent offline Android application for Ontario driving kn
 ## Download and installation
 Download [G1Quiz.apk](https://raw.githubusercontent.com/m4mallu/G1QuizApp/master/G1Quiz.apk), open it on your Android device and allow installation from that source if prompted. An existing installation may require the same signing key to update.
 
-**APK note:** The included APK is the developer-supplied tested build generated before the final launcher icon update. Rebuild and replace it to distribute the new icon. The source includes the new icon.
-
 ## Technical specifications
 | Component | Details |
 |---|---|
